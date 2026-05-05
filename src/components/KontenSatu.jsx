@@ -104,9 +104,6 @@ export default function KontenSatu({ darkMode, currentWeather, getWeatherIcon })
             </div>
 
 
-
-
-
         </div>
     )
 }
